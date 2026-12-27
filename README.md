@@ -1,4 +1,4 @@
-# A Java agent crew with Spring AI
+# A Java AI agents crew with Spring AI
 
 This Spring Boot console app uses the incubating Spring AI Agent project to turn a topic into a design, Python code, and a code review. The example builds an asynchronous task queue with retry logic.
 
