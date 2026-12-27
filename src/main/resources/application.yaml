@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: demo-spring-ai-agents
+  ai:
+    openai:
+      chat:
+        ai: responses
+      responses:
+        model: gpt-6.2-astre
+
+logging:
+  level:
+    root: WARN
